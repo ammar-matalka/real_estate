@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Transactions Menu -->
+    <menuitem id="menu_real_estate_transactions" name="Transactions" parent="menu_real_estate_main" sequence="30"/>
+    <menuitem id="menu_real_estate_transactions_list" name="All Transactions" parent="menu_real_estate_transactions" action="action_real_estate_transaction" sequence="10"/>
+
+    <!-- Invoices Menu -->
+    <menuitem id="menu_real_estate_invoices" name="Invoices" parent="menu_real_estate_main" sequence="40"/>
+    <menuitem id="menu_real_estate_invoices_list" name="All Invoices" parent="menu_real_estate_invoices" action="action_real_estate_invoice" sequence="10"/>
+</odoo>
